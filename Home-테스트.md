@@ -1,17 +1,4 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CSS 적용 예시</title>
-    <link rel="stylesheet" href="styles.css"> </head>
-<body>
-    <p>기본 글꼴 크기의 텍스트입니다.</p>
-    <p class="scss-font-small">글꼴 크기가 0.5em으로 작아진 텍스트입니다.</p>
-</body>
-</html>
-
-# SCSS<span id="scss-font-small">(Syntactically Awesome Style Sheets)</span> : UI 및 스타일링 확정
+# SCSS(Syntactically Awesome Style Sheets): UI 및 스타일링 확정
 |               라이브러리명               |  버전  | 다운로드 수 | Last publish |  용량  | 설명 |
 | :-: | :-: | :-: | :-: | :-: | :- | 
 | SCSS(Syntactically Awesome Style Sheets) | 1.87.0 | 11,602,251  |  3 days ago  | 5.7 MB | 기존 CSS 문법과 유사한 구문으로 CSS 코드를 더 효율적이고 체계적으로 작성할 수 있게 해주는 도구 | 
